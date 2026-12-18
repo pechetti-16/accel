@@ -1,0 +1,5 @@
+data/
+*.vcd
+hello
+__pycache__/
+*.pt
