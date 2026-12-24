@@ -1,0 +1,6 @@
+variant    median_ms
+o0         938.863
+scalar     167.916
+auto       31.618
+avx2       14.956
+avx2_omp   6.858

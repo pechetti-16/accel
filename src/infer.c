@@ -46,6 +46,7 @@ static void infer_one(const int8_t *x, const int8_t *w1, const int32_t *b1,
     }
 }
 
+#ifdef USE_AVX2
 static inline int32_t hsum(__m256i v) {
     __m128i s = _mm_add_epi32(_mm256_castsi256_si128(v), _mm256_extracti128_si256(v, 1));
     s = _mm_add_epi32(s, _mm_shuffle_epi32(s, _MM_SHUFFLE(1, 0, 3, 2)));
@@ -90,6 +91,8 @@ static void infer_one_avx2(const int8_t *x, const int8_t *w1, const int32_t *b1,
         out[k] = acc;
     }
 }
+
+#endif
 
 #ifdef USE_AVX2
 #define INFER infer_one_avx2
