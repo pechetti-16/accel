@@ -1,0 +1,13 @@
+schedule,threads,median_ms
+static,1,11.605
+static,2,6.620
+static,4,9.071
+static,6,6.667
+static,8,5.318
+static,12,5.598
+dynamic-64,1,11.624
+dynamic-64,2,6.541
+dynamic-64,4,7.206
+dynamic-64,6,6.095
+dynamic-64,8,5.695
+dynamic-64,12,7.992

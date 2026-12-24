@@ -113,6 +113,7 @@ int main(void) {
     double t[R];
     for (int r = 0; r < R; r++) {
         double s = now();
+        #pragma omp parallel for schedule(runtime)
         for (int n = 0; n < N; n++)
             INFER(X + (size_t)n * IN, w1, b1, w2, b2, m1, out + n * OUT);
         t[r] = now() - s;

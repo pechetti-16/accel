@@ -1,0 +1,18 @@
+threads=1
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 11.465 ms  (1.15 us/image)
+threads=2
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 7.667 ms  (0.77 us/image)
+threads=4
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 10.573 ms  (1.06 us/image)
+threads=6
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 7.193 ms  (0.72 us/image)
+threads=8
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 5.715 ms  (0.57 us/image)
+threads=12
+mismatching logits: 0 (must be 0)
+median time for 10000 images: 9.056 ms  (0.91 us/image)
